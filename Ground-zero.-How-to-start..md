@@ -7,4 +7,13 @@ The first thing you definitely need is an Editor where you will write your code,
 ### GIT
 to manage code you have to use git. To learn more about it, take a look at [Git Beginner's Guide for Dummies](https://backlogtool.com/git-guide/en/)
 
-Check, whether it already installed on your system. To do that go to the Terminal and type ```git``` there. If "go to the Terminal" doesn't say you much,  take a look at this (video)[]
+Check, whether it already installed on your system. To do that go to the Terminal and type ```git``` there. If "go to the Terminal" doesn't say you much,  take a look at this (video)[https://www.youtube.com/watch?v=zw7Nd67_aFw]
+
+If you don't have git installed. Run ```brew install git``` in your Terminal window. Most likely you also have to install **brew** for it, how to do it see on [brew's homepage](http://brew.sh/)
+
+### Get the code.
+After you have checked git on your system, go and clone repository. For that open your Terminal window and write the following:
+
+      $ git clone https://github.com/startup-boilerplate/homepage.git
+
+The command should get the code to your computer.
