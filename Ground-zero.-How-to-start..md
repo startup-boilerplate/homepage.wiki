@@ -11,7 +11,7 @@ Check, whether it already installed on your system. To do that go to the Termina
 
 If you don't have git installed. Run ```brew install git``` in your Terminal window. Most likely you also have to install **brew** for it, how to do it see on [brew's homepage](http://brew.sh/)
 
-### Code.
+### Source Code
 After you have checked git on your system, go and clone repository. For that open your Terminal window and write the following:
 
      $ git clone https://github.com/startup-boilerplate/homepage.git
