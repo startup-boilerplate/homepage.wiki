@@ -11,9 +11,14 @@ Check, whether it already installed on your system. To do that go to the Termina
 
 If you don't have git installed. Run ```brew install git``` in your Terminal window. Most likely you also have to install **brew** for it, how to do it see on [brew's homepage](http://brew.sh/)
 
-### Get the code.
+### Code.
 After you have checked git on your system, go and clone repository. For that open your Terminal window and write the following:
 
-      $ git clone https://github.com/startup-boilerplate/homepage.git
+     $ git clone https://github.com/startup-boilerplate/homepage.git
 
-The command should get the code to your computer.
+The command should get the code to your computer. The next step, open that code in your Atom IDE
+
+     $ atom homepage
+
+Now you have to see the code in your code Editor.
+
