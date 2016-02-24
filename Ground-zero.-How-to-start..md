@@ -1,7 +1,7 @@
 This introduction describes for beginners how to bootstrap your development environment on MacOSX.
 
 ### IDE 
-The first thing you definitely need is an Editor where you will write your code, it called IDE(Integrated development environment). We recommend to use [Atom](https://atom.io/) but [Sublime](http://www.sublimetext.com/) is also just fine for it.
+The first thing you definitely need is an Editor where you will write your code, it is also called IDE(Integrated development environment). We recommend to use [Atom](https://atom.io/) but [Sublime](http://www.sublimetext.com/) is also just fine for it.
 
 
 ### GIT
