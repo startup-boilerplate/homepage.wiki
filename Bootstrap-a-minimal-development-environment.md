@@ -15,6 +15,8 @@ Now you have to be able to check how a given implementation looks like in a brow
 
     $ cd /Users/<your user name>/homepage
 
+> If you are not aware what ```cd``` means, please take a look at any tutorials for working with *Terminal* / *Console* , for example that's one: (Introduction to the Mac OS X Command Line)[http://blog.teamtreehouse.com/introduction-to-the-mac-os-x-command-line]
+
 And than install all dependencies that homepage needs:
 
     $ npm install
@@ -24,4 +26,3 @@ After npm installed all dependencies that project needs, you have to launch a de
     $ npm run dev-server
 
 You have to take a bit of time till it loads and then call: ```127.0.0.1:8080``` in your browser and you have to see smth. pretty much like http://startupboilerplate.com/
-
