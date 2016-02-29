@@ -15,7 +15,7 @@ Now you have to be able to check how a given implementation looks like in a brow
 
     $ cd /Users/<your user name>/homepage
 
-> If you are not aware what ```cd``` means, please take a look at any tutorials for working with *Terminal* / *Console* , for example that's one: (Introduction to the Mac OS X Command Line)[http://blog.teamtreehouse.com/introduction-to-the-mac-os-x-command-line]
+> If you are not aware of what ```cd``` means, please take a look at any tutorials for working with *Terminal* / *Console* , for example that's one: (Introduction to the Mac OS X Command Line)[http://blog.teamtreehouse.com/introduction-to-the-mac-os-x-command-line]
 
 And than install all dependencies that homepage needs:
 
