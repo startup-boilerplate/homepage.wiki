@@ -8,7 +8,7 @@ After you get a ```brew``` callable on you Terminal, install **npm**:
 
     $ brew search npm
 
-If you see a green check mark besides npm, then you have nothing to worry about any more. In other case run ```brew install npm```. [NPM](https://www.npmjs.com/) is nothing else as a service that enables a work with packages written in JavaScript.
+If you see a green check mark besides npm, then you have nothing to worry about any more. In other case run ```brew install npm```. [NPM](https://www.npmjs.com/) is nothing else as a service that enables a sufficient work with packages written in JavaScript.
 
 
 Now you have to be able to check how a given implementation looks like in a browser. For that, go into your ```homepage```folder, most probably it's stored in your Users root and can be look like that:
