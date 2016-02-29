@@ -1,7 +1,7 @@
 After you got you code to be visible in a editor, the next thing to do is to get the current implementation visible in a browser. 
 > Actually the current setup encourages you to work with Docker, but it is not always possible in terms of pc power and storage capacity
 
-First of all make sure you have a ```brew``` installed, in other words if you call it Termnial, you get a reasonable response. If you still don't have ```brew``` installed, go to [brew's intro page](http://brew.sh/) a see how to install it.
+First of all make sure you have a ```brew``` installed, in other words if you call it Termnial, you get a reasonable response. If you still don't have ```brew``` installed, go to [brew's intro page](http://brew.sh/) and see how to install it.
 
 
 After you get a ```brew``` callable on you Terminal, install **npm**:
